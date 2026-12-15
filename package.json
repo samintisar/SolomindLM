@@ -83,7 +83,7 @@
     "@types/bun": "^1.4.2",
     "@types/node": "^25.9.8",
     "@typescript/native-preview": "^7.0.0-dev.20260707.2",
-    "convex": "1.45.0",
+    "convex": "1.48.0",
     "convex-test": "^0.0.58",
     "dotenv": "^17.4.2",
     "knip": "^6.38.0",
